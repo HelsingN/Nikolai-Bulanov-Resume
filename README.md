@@ -1,6 +1,6 @@
 # Nikolai Bulanov
 
-**Senior Linux System Administrator**
+**System Administrator | Infrastructure Engineer**
 
 Haifa, Israel | +972 55 773 1613 | [dbnavh@gmail.com](mailto:dbnavh@gmail.com) | [LinkedIn](https://www.linkedin.com/in/nikolai-bulanov/)
 
